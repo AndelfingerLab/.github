@@ -38,5 +38,5 @@ Reusable scripts, functions, and templates developed by lab members.
 Protocols, tutorials, and guidelines for computational analyses.
 
 ## Contact
-recherche.gregor.andelfinger.hsj@ssss.gouv.qc.ca
+recherche.gregor.andelfinger.hsj@ssss.gouv.qc.ca, 
 Montréal, Canada
