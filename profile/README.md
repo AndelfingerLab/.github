@@ -1,6 +1,6 @@
 # Andelfinger Laboratory
 
-Welcome to the GitHub organization of the Andelfinger Laboratory.
+Welcome to the GitHub organization of the Gregor Andelfinger Laboratory.
 
 ## About Us
 
